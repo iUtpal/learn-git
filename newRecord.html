@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">Utpal's Portal</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="newRecord.html">New record</a></li>
+        </ul>
+    </nav>
+    <div class="main-form">
+        <div class="container">
+            <p class="heading">Applicant Info</p>
+            <div class="form">
+                <div class="status">
+                    <div class="success">Success!</div>
+                    <div class="count">1 application till date</div>
+                </div>
+                <div>
+                    <input type="text" id="name" placeholder="Full name..." autocomplete="off">
+                </div>
+                <div>
+                    <input type="text" id="email" placeholder="Email ID..." autocomplete="off">
+                    <input type="text" id="tel" placeholder="Mobile number..." autocomplete="off">
+                </div>
+                <div>
+                    <textarea name="ind-address" id="ind-address" rows="3" placeholder="Current address..."></textarea>
+                </div>
+                <div>
+                    <textarea name="bd-address" id="bd-address" rows="3" placeholder="Previous address..."></textarea>
+                </div>
+                <div>
+                    <input type="text" id="mhano" placeholder="MHA File No...">
+                </div>
+                <div>
+                    <input type="datetime-local" id="date" placeholder="Submission datetime">
+                </div>
+                <div>
+                    <button class="submit-btn">Save Applicant</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="app.js">
+
+</script>
+
+</html>
